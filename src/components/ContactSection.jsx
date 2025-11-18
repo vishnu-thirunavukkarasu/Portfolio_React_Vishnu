@@ -52,7 +52,7 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium">Location</h4>
                   <span className="text-muted-foreground">
-                    Coburg, Germany
+                    Paderborn, Germany
                   </span>
                 </div>
               </div>
