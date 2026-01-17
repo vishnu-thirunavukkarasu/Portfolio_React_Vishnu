@@ -18,6 +18,16 @@ const projects = [
     tags: ["KiCad", "C", "STM32"],
     demoUrl: "#",
   },
+  {
+  id: 3,
+  title: "Custom Practice Website (Ongoing)",
+  description:
+    "Developing a custom full-stack practice website to improve my frontend and backend skills. The project focuses on building responsive UI components, handling user interactions, and integrating backend services step by step. It is an ongoing project where I continuously experiment with layouts, features, and clean code practices.",
+  tags: ["HTML", "CSS", "JavaScript", "React", "Spring Boot"],
+  demoUrl: "#",
+  githubUrl: "https://github.com/vishnu-thirunavukkarasu/Practice_website",
+  status: "In Progress",
+},
 ];
 
 export const ProjectsSection = () => {
