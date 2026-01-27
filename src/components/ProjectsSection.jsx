@@ -12,10 +12,12 @@ const projects = [
   },
   {
     id: 2,
-    title: "Room Condition Monitoring PCB Design",
+    title: "Spring Boot + React Product Manager (CRUD with Image Upload)",
     description:
-      "Designed a PCB using KiCad for real-time room condition monitoring, integrating STM32 microcontroller and embedded C logic to process sensor data for motion detection and environmental analysis.",
-    tags: ["KiCad", "C", "STM32"],
+      "Built a full-stack product management application with Spring Boot REST API backend and React frontend.",
+    tags: ["HTML", "CSS", "JavaScript", "React", "Spring Boot","Spring Web"],
+    githubUrl: "https://github.com/vishnu-thirunavukkarasu/springboot_project",
+    status: "Completed",
     demoUrl: "#",
   },
   {
