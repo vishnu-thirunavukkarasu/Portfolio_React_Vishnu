@@ -3,33 +3,53 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "Signal Processing Interface for Social Network",
+    title: "Climate Evidence Explorer – AI-Powered RAG Research Assistant",
     description:
-      "Built a signal processing interface using Python, NumPy, and NetworkX to analyze and visualize real-time communication signals for a social network, enabling seamless interaction between friends.",
-    tags: ["Python", "NumPy", "NetworkX"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/vishnu-thirunavukkarasu/Python_Numpy_Signal_Processing",
+      "Developing a full-stack RAG research assistant for German climate reports (2018–2025). Implemented hybrid retrieval combining keyword search and semantic vector search using Reciprocal Rank Fusion (RRF). Integrated PostgreSQL with pgvector for vector storage and locally hosted Qwen models through Ollama for embeddings and grounded answer generation. Provides source-linked citations referencing original PDF pages for transparent and verifiable responses.",
+    tags: [
+      "Java",
+      "Spring Boot",
+      "Spring AI",
+      "RAG",
+      "LLMs",
+      "Ollama",
+      "Qwen",
+      "React",
+      "PostgreSQL",
+      "pgvector",
+    ],
+    status: "In Progress",
+    // Add GitHub and demo URLs when available
   },
   {
     id: 2,
-    title: "Spring Boot + React Product Manager (CRUD with Image Upload)",
+    title: "Signal Processing Interface for Social Network",
     description:
-      "Built a full-stack product management application with Spring Boot REST API backend and React frontend.",
-    tags: ["HTML", "CSS", "JavaScript", "React", "Spring Boot","Spring Web"],
-    githubUrl: "https://github.com/vishnu-thirunavukkarasu/springboot_project",
-    status: "Completed",
-    demoUrl: "#",
+      "Built a signal processing interface using Python, NumPy, and NetworkX to analyze and visualize communication signals.",
+    tags: ["Python", "NumPy", "NetworkX"],
+    githubUrl:
+      "https://github.com/vishnu-thirunavukkarasu/Python_Numpy_Signal_Processing",
   },
   {
-  id: 3,
-  title: "Custom Practice Website (Ongoing)",
-  description:
-    "Developing a custom full-stack practice website to improve my frontend and backend skills. The project focuses on building responsive UI components, handling user interactions, and integrating backend services step by step. It is an ongoing project where I continuously experiment with layouts, features, and clean code practices.",
-  tags: ["HTML", "CSS", "JavaScript", "React", "Spring Boot"],
-  demoUrl: "#",
-  githubUrl: "https://github.com/vishnu-thirunavukkarasu/Practice_website",
-  status: "In Progress",
-},
+    id: 3,
+    title: "Spring Boot + React Product Manager",
+    description:
+      "Built a full-stack product management application with Spring Boot REST APIs and React, including CRUD operations and image uploads.",
+    tags: ["React", "JavaScript", "Spring Boot", "Spring Web"],
+    githubUrl:
+      "https://github.com/vishnu-thirunavukkarasu/springboot_project",
+    status: "Completed",
+  },
+  {
+    id: 4,
+    title: "Custom Practice Website",
+    description:
+      "Developing a full-stack practice website to experiment with responsive UI components, frontend interactions, and backend integrations.",
+    tags: ["HTML", "CSS", "JavaScript", "React", "Spring Boot"],
+    githubUrl:
+      "https://github.com/vishnu-thirunavukkarasu/Practice_website",
+    status: "In Progress",
+  },
 ];
 
 export const ProjectsSection = () => {
