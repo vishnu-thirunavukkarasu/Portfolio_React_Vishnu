@@ -23,6 +23,16 @@ const projects = [
   },
   {
     id: 2,
+    title: "Semiconductor Manufacturing RAG Assistant",
+    description:
+      "Built a beginner-friendly document chatbot that chunks a semiconductor manufacturing guide by section, embeds text with all-MiniLM-L6-v2, retrieves relevant sections by cosine similarity, and generates grounded answers with Gemma 3 1B through Ollama. The Streamlit interface displays the answer and its source sections.",
+    tags: ["Python", "RAG", "Streamlit", "Sentence Transformers", "Ollama", "Gemma"],
+    githubUrl:
+      "https://github.com/vishnu-thirunavukkarasu/semiconductor-rag-assistant",
+    status: "Completed",
+  },
+  {
+    id: 3,
     title: "Signal Processing Interface for Social Network",
     description:
       "Built a signal processing interface using Python, NumPy, and NetworkX to analyze and visualize communication signals.",
@@ -31,7 +41,7 @@ const projects = [
       "https://github.com/vishnu-thirunavukkarasu/Python_Numpy_Signal_Processing",
   },
   {
-    id: 3,
+    id: 4,
     title: "Spring Boot + React Product Manager",
     description:
       "Built a full-stack product management application with Spring Boot REST APIs and React, including CRUD operations and image uploads.",
@@ -41,7 +51,7 @@ const projects = [
     status: "Completed",
   },
   {
-    id: 4,
+    id: 5,
     title: "Custom Practice Website",
     description:
       "Developing a full-stack practice website to experiment with responsive UI components, frontend interactions, and backend integrations.",
